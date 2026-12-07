@@ -1,0 +1,12 @@
+package com.newtube.data.prefs
+
+import android.content.Context
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.preferencesDataStore
+
+
+val Context.accountDatastore : DataStore<Preferences> by preferencesDataStore("accounts")
+
+class PreferenceAccount {
+}
