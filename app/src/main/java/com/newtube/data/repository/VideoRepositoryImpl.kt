@@ -53,7 +53,7 @@ class VideoRepositoryImpl @Inject constructor(
         dao.shortVideoPaged()
     }
 
-    override fun observe(id: String): Flow<Video>? {
+    override fun observe(id: String): Flow<Video?> {
         return dao.observeById(id = id)?.map { entity -> entity.toDomain() }
     }
 
