@@ -17,7 +17,7 @@ interface VideoRepository {
 
     fun shorts(): Flow<PagingData<Video>>
 
-    fun observe(id: String): Flow<Video>?
+    fun observe(id: String): Flow<Video?>
 
     fun related(excludeId: String): Flow<List<Video>>
 
